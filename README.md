@@ -38,4 +38,4 @@ My goal is to become a Data Analyst by building real-world projects and continuo
 
 LinkedIn: *(Add your LinkedIn later)*
 
-Email: *(Optional)*
+Email: singhparth056@gmail.com
